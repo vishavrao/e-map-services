@@ -2,43 +2,19 @@
   {
     "src": "assets/optimized/project-01-full.webp",
     "title": "Illuminated lotus installation",
-    "category": "Festive & mall d\u00e9cor",
+    "category": "Festive & mall décor",
     "group": "festive"
   },
   {
     "src": "assets/optimized/project-04-full.webp",
-    "title": "Valentine\u2019s fair entrance",
-    "category": "Customised theme d\u00e9cor",
-    "group": "festive"
-  },
-  {
-    "src": "assets/optimized/project-07-full.webp",
-    "title": "A festive arrival experience",
-    "category": "Festive & theme d\u00e9cor",
+    "title": "Valentine’s fair entrance",
+    "category": "Customised theme décor",
     "group": "festive"
   },
   {
     "src": "assets/optimized/project-09-full.webp",
     "title": "Celebrating India",
-    "category": "Mall d\u00e9cor & fabrication",
-    "group": "festive"
-  },
-  {
-    "src": "assets/optimized/project-12-full.webp",
-    "title": "A tricolour statement",
-    "category": "Fabrication & props",
-    "group": "festive"
-  },
-  {
-    "src": "assets/optimized/project-17-full.webp",
-    "title": "Bringing a market to life",
-    "category": "Carnivals & festive d\u00e9cor",
-    "group": "festive"
-  },
-  {
-    "src": "assets/optimized/project-19-full.webp",
-    "title": "Independence Day installation",
-    "category": "Customised theme d\u00e9cor",
+    "category": "Mall décor & fabrication",
     "group": "festive"
   },
   {
@@ -85,7 +61,7 @@
   },
   {
     "src": "assets/optimized/project-03-full.webp",
-    "title": "A fa\u00e7ade dressed in light",
+    "title": "A façade dressed in light",
     "category": "Lighting & installations",
     "group": "lighting"
   },
@@ -112,5 +88,17 @@
     "title": "Behind the installation",
     "category": "Production & installation",
     "group": "production"
+  },
+  {
+    "src": "assets/optimized/project-20-full.webp",
+    "title": "Diwali mall décor installation",
+    "category": "Festive & mall décor",
+    "group": "festive"
+  },
+  {
+    "src": "assets/optimized/project-21-full.webp",
+    "title": "Independence Day mall installation",
+    "category": "Festive & mall décor",
+    "group": "festive"
   }
 ]
