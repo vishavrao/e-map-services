@@ -1,4 +1,12 @@
 const cards = [...document.querySelectorAll('.project')];
+// Keep the portfolio focused on the current approved selection.
+cards.filter(card => /Golf-side automotive showcase|Corporate gathering on the lawn/i.test(card.getAttribute('aria-label') || '')).forEach(card => card.remove());
+const replacement = document.querySelector('.project[aria-label*="Valentine"] img');
+if (replacement) {
+  replacement.src = 'assets/project-22.png';
+  replacement.srcset = '';
+  replacement.dataset.full = 'assets/project-22.png';
+}
 const filters = [...document.querySelectorAll('[data-filter]')];
 filters.forEach(button => button.addEventListener('click', () => {
   filters.forEach(b => { b.classList.toggle('active', b === button); b.setAttribute('aria-pressed', String(b === button)); });
@@ -48,6 +56,13 @@ if ('IntersectionObserver' in window) {
 document.querySelectorAll("video").forEach((video, index) => {
   const posters = ["project-20-480.webp", "project-21-480.webp", "project-16-480.webp"];
   if (!video.poster && posters[index]) video.poster = `assets/optimized/${posters[index]}`;
+  video.muted = true;
+  video.loop = true;
+  video.autoplay = true;
+  video.setAttribute('muted', '');
+  video.setAttribute('loop', '');
+  video.setAttribute('autoplay', '');
+  video.play().catch(() => {});
   video.addEventListener("play", () => {
     document.querySelectorAll("video").forEach(other => { if (other !== video) other.pause(); });
   });
