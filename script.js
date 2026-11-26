@@ -1,6 +1,6 @@
 const cards = [...document.querySelectorAll('.project')];
 // Keep the portfolio focused on the current approved selection.
-cards.filter(card => /Golf-side automotive showcase|Corporate gathering on the lawn/i.test(card.getAttribute('aria-label') || '')).forEach(card => card.remove());
+cards.filter(card => /Golf-side automotive showcase|Corporate gathering on the lawn|An evening on stage|Golf tournament branding/i.test(card.getAttribute('aria-label') || '')).forEach(card => card.remove());
 const replacement = document.querySelector('.project[aria-label*="Valentine"] img');
 if (replacement) {
   replacement.src = 'assets/project-22.png';
