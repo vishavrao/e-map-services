@@ -68,3 +68,15 @@ header{padding:14px 5%;gap:28px;background:linear-gradient(110deg,#242328f5,#131
 @media(max-width:600px){.client-list>.client-logo:last-child{grid-column:auto;width:auto;justify-self:stretch}}
 
 .faq{background:#f7f7f8}.faq details{max-width:900px;border-bottom:1px solid var(--border);padding:20px 0}.faq summary{cursor:pointer;font-weight:600;font-size:18px;min-height:44px}.faq summary:focus-visible{outline:3px solid #a57b31;outline-offset:5px}.faq details p{color:var(--muted);margin:12px 0 0;max-width:760px}
+
+/* Final responsive safeguards for very narrow phones and dynamic media. */
+html,body{max-width:100%;overflow-x:hidden}
+header,.brand,nav,.hero-actions,.section-top,.lightbox-top,.lightbox-bottom{min-width:0}
+.brand-name{overflow-wrap:anywhere}
+video{max-width:100%}
+@media(max-width:480px){
+  .brand{max-width:100%;flex-wrap:nowrap}
+  .brand-name{min-width:0;white-space:normal;line-height:1.2}
+  nav a,nav .nav-contact{overflow-wrap:anywhere}
+  dialog{width:calc(100vw - 20px);margin:10px}
+}
