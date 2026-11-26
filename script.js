@@ -45,4 +45,10 @@ if ('IntersectionObserver' in window) {
 }
 
 // Keep playback focused and avoid competing audio.
-document.querySelectorAll("video").forEach(video => video.addEventListener("play", () => { document.querySelectorAll("video").forEach(other => { if (other !== video) other.pause(); }); }));
+document.querySelectorAll("video").forEach((video, index) => {
+  const posters = ["project-20-480.webp", "project-21-480.webp", "project-16-480.webp"];
+  if (!video.poster && posters[index]) video.poster = `assets/optimized/${posters[index]}`;
+  video.addEventListener("play", () => {
+    document.querySelectorAll("video").forEach(other => { if (other !== video) other.pause(); });
+  });
+});
